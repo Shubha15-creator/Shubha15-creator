@@ -1,16 +1,33 @@
 ## Hi there 👋
 
-<!--
-**Shubha15-creator/Shubha15-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Shubhanshi 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech Student in computer science with specialization in internet of things, blockchain technology and cybersecurity  
+📡 CCNA Certified  
+💻 Interested in Networking, Python & Web Development  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Skills
+- Python
+- C++
+- HTML & CSS
+- Networking Fundamentals
+
+---
+
+## 📌 Current Project
+- smart LPG gas monitoring and alarming system
+- 5G servuce basec interface
+
+---
+
+## 🎯 Goals
+- Learn Network Automation
+- Build Real-World Projects
+- Improve Problem Solving Skills
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: linkedin.com/in/shubhanshi-sendhiya-422148334
